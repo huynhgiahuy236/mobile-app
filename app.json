@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "PhoneHub App",
+    "slug": "phonehub-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "phonehubapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.giahuyreactnative.phonehubapp"
+    },
+    "android": {
+      "package": "com.giahuyreactnative.phonehubapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "giahuy_reactnative",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/8dff55e3-e46c-400e-a11e-48e2b1552564"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ed7cd992-d677-49b3-a380-e46750e491fd"
+      }
+    }
+  }
+}
